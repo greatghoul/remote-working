@@ -108,6 +108,7 @@
 - [Jobs Every Hour](https://jobseveryhour.com/remote/) - 英文求职搜索引擎，每小时直接读取 1.2 万多家公司官网招聘系统里的在招岗位（远程岗位 5.7 万多个），岗位关闭即下架；可按技能、地区和远程筛选，免费免登录，申请直达雇主官网
 - [FreshRemoteRoles](https://freshremoteroles.com/) - 英文远程招聘网站，只收录 100% 远程岗位（不含混合办公和坐班），岗位直接来自 800 多家公司官网的招聘页，每天更新；有单独的全球不限（Worldwide）远程岗位页面，可按方向和国家筛选，免费免登录浏览，申请直达公司官网
 - [Find Remote Jobs](https://findremote.online/) - 免费汇总海外远程岗位，用中文拆出地区、时区和薪资，点过去直达原帖或官网投递。
+- [Get Paid To Train AI](https://getpaidtotrain.ai/) - 英文的 AI 训练与数据标注招聘网站，收录远程职位并标出薪酬，免费免登录浏览
 <a name="hAY3C"></a>
 ## 用工平台
 
