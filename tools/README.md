@@ -38,6 +38,10 @@
 - [PayJS](https://payjs.cn/) - 国产，PAYJS支付个人接口旨在解决需要使用交易数据流的个人开发者、个人创业者、个体户等小微支付需求,提供的一个正规、安全、稳定、可靠、丰富的支付API接口
 - [Paddle](https://paddle.com/) - 主打为 Saas 商家提供解决方案，说白了支持商家灵活定价和使用订阅制。有很多知名的中小软件商使用，国内独立开发者的 Markdown 编辑器Mweb 使用了 Paddle服务。 ([via](https://blog.shuziyimin.org/866))
 
+## 税务合规
+
+- [fbar114-form8938-feie2555-cli](https://github.com/hanzili/fbar114-form8938-feie2555-cli) - 开源零依赖离线 Node.js CLI，面向海外远程工作者与数字游民，用于测算 2026 美国 FinCEN 114 FBAR（>$10K 峰值与 17 种财政部汇率）、Form 8938 FATCA 门槛、Form 2555 FEIE 330 天境外居住测试（$132,900 免税额）及 Form 1116 FTC 对比（MIT）
+
 
 ---
 
