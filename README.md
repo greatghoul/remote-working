@@ -134,6 +134,7 @@
 收集整理有助于远程办公沟通协作的各种工具和服务
 
 **最近收录：**
+- [fbar114-form8938-feie2555-cli](https://github.com/hanzili/fbar114-form8938-feie2555-cli) - 开源零依赖离线 Node.js CLI，用于海外远程工作者与数字游民测算 2026 美国 FinCEN 114 FBAR、Form 8938 FATCA、Form 2555 FEIE 330 天境外居住测试及 Form 1116 FTC（MIT）
 - [Notion](https://www.notion.so/) - 可定制性非常高的协作工具
 - [Trello](https://trello.com/) - 轻量级团队流程协作和列表管理平台
 - [Tower](https://tower.im/) - 简单好用的团队协作工具
