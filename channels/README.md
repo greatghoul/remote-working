@@ -2,10 +2,8 @@
 
 整理远程相关的博客、媒体，微信公众号等渠道
 
-<a name="CMaCA"></a>
 ## 交流社区
 
-<a name="RFE8f"></a>
 ### 活跃中的
 
 - [**电鸭社区**](https://eleduck.com/)** - 非常活跃，国内最大的远程工作交流社区**
@@ -23,18 +21,15 @@
 - [RW实验室](https://www.rwnomad.com/) - DAO理念的共创型数字游民社区
 - [WorkBest](https://www.workbest.xyz/) - 远程工作招聘平台
 
-<a name="YWHfL"></a>
 ### 不再维护的
 
 - <br />
-<a name="pGZQA"></a>
 ### 关闭的
 
 - [~~一早一晚~~](http://yizaoyiwan.com/)~~ - 电鸭社区的前身，现已停止更新~~
 - [~~V2MM~~](https://v2mm.tech/)
 - [~~角马原力社区~~](http://www.gnuforce.com/community)
 
-<a name="MwX8G"></a>
 ## 博客
 
 - [~~朝露~~](http://www.littledew.com/)~~ - 自由工作生涯的探索之路~~
@@ -62,7 +57,6 @@
 - [远程工作Hub](https://t.me/s/remote_job_cn) - Telegram 频道，分享全球远程工作相关的文章和工作机会，打造远程工作者成长社区
 - [远程工作AI情报站](https://t.me/s/RemoteJobsCN) - Telegram 频道，集合 V2EX 招聘频道、电鸭、abetterweb3、dejob、Bossjob 等
 
-<a name="j1WuS"></a>
 ## 微信公众号
 
 - **FreelancerX** (`xfreelancer`) - 一个关于自由职业、数字游民、远程办公的公众号
@@ -71,7 +65,6 @@
 - [自由职业社区](https://mp.weixin.qq.com/s/9cdeXi00Qsaw54RdCCPCFg) - 自由职业/远程工作/创业者聚集地，资源共享
 - **土土土槽** - 都市青年生活记录 换一种姿势吐槽生活。很多自由职业的思考和复盘
 
-<a name="MgtwK"></a>
 ## 招聘网站
 
 - [电鸭社区招聘](https://eleduck.com/categories/5/tags/0-0-19) - 电鸭社区远程工作版块
@@ -109,7 +102,6 @@
 - [FreshRemoteRoles](https://freshremoteroles.com/) - 英文远程招聘网站，只收录 100% 远程岗位（不含混合办公和坐班），岗位直接来自 800 多家公司官网的招聘页，每天更新；有单独的全球不限（Worldwide）远程岗位页面，可按方向和国家筛选，免费免登录浏览，申请直达公司官网
 - [Find Remote Jobs](https://findremote.online/) - 免费汇总海外远程岗位，用中文拆出地区、时区和薪资，点过去直达原帖或官网投递。
 - [Get Paid To Train AI](https://getpaidtotrain.ai/) - 英文的 AI 训练与数据标注招聘网站，收录远程职位并标出薪酬，免费免登录浏览
-<a name="hAY3C"></a>
 ## 用工平台
 
 - [码市](https://mart.coding.net/)

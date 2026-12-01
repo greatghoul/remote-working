@@ -91,6 +91,7 @@
 整理远程相关的博客、媒体，微信公众号等渠道
 
 **最近收录：**
+- [Get Paid To Train AI](https://getpaidtotrain.ai/) - 英文的 AI 训练与数据标注招聘网站，收录远程职位并标出薪酬，免费免登录浏览
 - [Jobs Every Hour](https://jobseveryhour.com/remote/) - 英文求职搜索引擎，每小时直接读取 1.2 万多家公司官网招聘系统里的在招岗位（远程岗位 5.7 万多个），岗位关闭即下架；可按技能、地区和远程筛选，免费免登录，申请直达雇主官网
 - [Find Remote Jobs](https://findremote.online/) - 免费汇总海外远程岗位，用中文拆出地区、时区和薪资，点过去直达原帖或官网投递。
 - [FreshRemoteRoles](https://freshremoteroles.com/) - 英文远程招聘网站，只收录 100% 远程岗位（不含混合办公和坐班），岗位直接来自 800 多家公司官网的招聘页，每天更新；有单独的全球不限（Worldwide）远程岗位页面，可按方向和国家筛选，免费免登录浏览，申请直达公司官网
@@ -100,7 +101,6 @@
 - [AI Gig Scout](https://aigigscout.com/) - 英文的远程 AI 训练、评测、数据与编程零工聚合目录，汇总 Micro1、SME Careers、Mercor、Sovrano AI、Ethos AI、AfterQuery 等平台的职位，可按平台、工作类型、报酬和申请资格筛选，免费免登录浏览，并跳转原平台申请
 - [无界岛](https://www.wujiework.com/) - 汇总人在国内能做的远程工作：海外接单平台的项目、只收接受中国或全球不限的海外远程岗位、国内远程招聘，中文整理并换算人民币，附原招聘页链接
 - [Jaabz](https://jaabz.com/) - 面向国际求职者的科技职位平台，支持远程、签证担保与 relocation 筛选
-- [Curated AI Jobs](https://job.careers/) - 汇集 AI 与机器学习领域的职位，可按岗位方向和地区（美国、英国、欧洲及远程）筛选、比较职位要求，并前往雇主网站申请
 
 👉 [查看更多渠道](channels)
 
