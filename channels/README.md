@@ -102,6 +102,7 @@
 - [FreshRemoteRoles](https://freshremoteroles.com/) - 英文远程招聘网站，只收录 100% 远程岗位（不含混合办公和坐班），岗位直接来自 800 多家公司官网的招聘页，每天更新；有单独的全球不限（Worldwide）远程岗位页面，可按方向和国家筛选，免费免登录浏览，申请直达公司官网
 - [Find Remote Jobs](https://findremote.online/) - 免费汇总海外远程岗位，用中文拆出地区、时区和薪资，点过去直达原帖或官网投递。
 - [Get Paid To Train AI](https://getpaidtotrain.ai/) - 英文的 AI 训练与数据标注招聘网站，收录远程职位并标出薪酬，免费免登录浏览
+- [Tivrin 远程职位](https://tivrin.com/remote) - 覆盖 28 个国家/地区市场的 500,000+ 在招岗位，其中包含 10,800+ 个纯远程职位；支持签证担保、薪资与时区筛选，免登录即可浏览，申请直达雇主官网
 - [TT3Labs](https://tt3labs.com/) - 中英双语远程招聘平台，岗位多来自 AI、Web3、FinTech 团队，上线前经过审核；求职者免费免登录浏览，招聘方免费发布
 
 ## 用工平台
