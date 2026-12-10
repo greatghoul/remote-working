@@ -103,6 +103,7 @@
 - [Find Remote Jobs](https://findremote.online/) - 免费汇总海外远程岗位，用中文拆出地区、时区和薪资，点过去直达原帖或官网投递。
 - [Get Paid To Train AI](https://getpaidtotrain.ai/) - 英文的 AI 训练与数据标注招聘网站，收录远程职位并标出薪酬，免费免登录浏览
 - [Tivrin 远程职位](https://tivrin.com/remote) - 覆盖 28 个国家/地区市场的 500,000+ 在招岗位，其中包含 10,800+ 个纯远程职位；支持签证担保、薪资与时区筛选，免登录即可浏览，申请直达雇主官网
+
 ## 用工平台
 
 - [码市](https://mart.coding.net/)
