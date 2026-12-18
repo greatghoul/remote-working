@@ -104,6 +104,7 @@
 - [Get Paid To Train AI](https://getpaidtotrain.ai/) - 英文的 AI 训练与数据标注招聘网站，收录远程职位并标出薪酬，免费免登录浏览
 - [Tivrin 远程职位](https://tivrin.com/remote) - 覆盖 28 个国家/地区市场的 500,000+ 在招岗位，其中包含 10,800+ 个纯远程职位；支持签证担保、薪资与时区筛选，免登录即可浏览，申请直达雇主官网
 - [TT3Labs](https://tt3labs.com/) - 中英双语远程招聘平台，岗位多来自 AI、Web3、FinTech 团队，上线前经过审核；求职者免费免登录浏览，招聘方免费发布
+- [Health Vietnam 医疗健康招聘](https://healthvietnam.com/jobs/location/hybrid) - 面向越南及东南亚的医疗、临床数据与健康科技混合办公/远程岗位看板（3,470+ 总岗位，其中 62 个远程/混合办公），免费免登录浏览，并配套开源 [5 项临床/营养 SKILL.md 技能、零鉴权 Remote MCP 与 16+ WHO 亚太计算器](https://github.com/healthvietnam/healthvietnam.com)
 
 ## 用工平台
 
