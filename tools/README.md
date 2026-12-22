@@ -12,6 +12,7 @@
 - [tita](http://www.tita.com/) - 企业级的工作计划管理平台，其实我想说，它的首页真的好酷。
 - [I Done This](https://home.idonethis.com/) - 基于邮件的团队日报工具，小巧实用
 - [Notion](https://www.notion.so/) - 可定制性非常高，支持看板，时间线等多种视图
+- [Taskade](https://www.taskade.com/) - 团队协作工作区，把项目、AI 智能体和自动化放在一起，也可以用一句描述生成可运行的应用（Taskade Genesis）
 
 <a name="n3LWz"></a>
 ## 计时工具
