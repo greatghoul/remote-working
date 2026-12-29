@@ -54,6 +54,7 @@
 收集整理在国内招聘过的远程团队
 
 **最近收录：**
+- [灵鹿 Link](teams) - 多模态 AI 聚合平台
 - [定点美物科技](teams) - 电商供应链
 - [Giggle Academy](teams) - 教育
 - [Mobile Factory, Inc](teams) - 游戏开发
