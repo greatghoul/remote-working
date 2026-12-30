@@ -104,6 +104,7 @@
 - [Get Paid To Train AI](https://getpaidtotrain.ai/) - 英文的 AI 训练与数据标注招聘网站，收录远程职位并标出薪酬，免费免登录浏览
 - [Tivrin 远程职位](https://tivrin.com/remote) - 覆盖 28 个国家/地区市场的 500,000+ 在招岗位，其中包含 10,800+ 个纯远程职位；支持签证担保、薪资与时区筛选，免登录即可浏览，申请直达雇主官网
 - [TT3Labs](https://tt3labs.com/) - 中英双语远程招聘平台，岗位多来自 AI、Web3、FinTech 团队，上线前经过审核；求职者免费免登录浏览，招聘方免费发布
+- [行家集 HiHangjia](https://hihangjia.com/opportunities/remote?lang=zh-CN) - 中英文远程岗位，涵盖开发、设计、运营和 Web3，可免登录浏览并对照招聘原文，站内投递需登录，求职者免费
 
 ## 用工平台
 
