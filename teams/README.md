@@ -234,7 +234,7 @@
 ### AI
 
 - [Vyro.ai](https://vyro.ai/) - AI内容生成产品 / Golang，Postgres，Cassandra / [相关招聘](https://learnku.com/go/t/89261)
-- [灵鹿 Link](https://linglulink.com/) - 多模态 AI 聚合平台 / API 网关, SSE / [相关招聘](https://eleduck.com/posts/pqfyld)
+- [灵鹿 Link](https://linglulink.com/) - 多模态 AI 聚合平台 / API 网关, SSE / [相关招聘](https://github.com/TokenRollAI/talent-hub-cn/issues/49)
 
 ### 其他
 
