@@ -100,6 +100,7 @@
 - [remoteYes](https://remoteyes.io/) - 英文远程招聘网站，支持地区、职能、资历和雇佣类型筛选，免费免登录浏览并跳转原始岗位申请；AI 求职助手需登录，申请地区限制以具体岗位为准
 - [Jobs Every Hour](https://jobseveryhour.com/remote/) - 英文求职搜索引擎，每小时直接读取 1.2 万多家公司官网招聘系统里的在招岗位（远程岗位 5.7 万多个），岗位关闭即下架；可按技能、地区和远程筛选，免费免登录，申请直达雇主官网
 - [FreshRemoteRoles](https://freshremoteroles.com/) - 英文远程招聘网站，只收录 100% 远程岗位（不含混合办公和坐班），岗位直接来自 800 多家公司官网的招聘页，每天更新；有单独的全球不限（Worldwide）远程岗位页面，可按方向和国家筛选，免费免登录浏览，申请直达公司官网
+- [行家集 HiHangjia](https://hihangjia.com/opportunities/remote?lang=zh-CN) - 中英文远程岗位，涵盖开发、设计、运营和 Web3，可免登录浏览并对照招聘原文，站内投递需登录，求职者免费
 - [Find Remote Jobs](https://findremote.online/) - 免费汇总海外远程岗位，用中文拆出地区、时区和薪资，点过去直达原帖或官网投递。
 - [Get Paid To Train AI](https://getpaidtotrain.ai/) - 英文的 AI 训练与数据标注招聘网站，收录远程职位并标出薪酬，免费免登录浏览
 - [Tivrin 远程职位](https://tivrin.com/remote) - 覆盖 28 个国家/地区市场的 500,000+ 在招岗位，其中包含 10,800+ 个纯远程职位；支持签证担保、薪资与时区筛选，免登录即可浏览，申请直达雇主官网
