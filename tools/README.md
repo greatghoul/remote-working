@@ -45,6 +45,10 @@
 - [票汇 Pro (Piaohui)](https://zidliu11-ops.github.io/piaohui/) - 纯浏览器离线（Network = 0）中国数电票 PDF/OFD/XML 批量解析、购销税号提取、自动查重、财务汇总 Excel 导出与 A4 双拼打印工作台，适合远程自由职业者与个人接单报销对账（[开源 MIT](https://github.com/zidliu11-ops/piaohui)）
 
 
+## 团队活动与礼物交换
+
+- [GiftBack](https://joingiftback.com/white-elephant) - 免费无广告的远程团队活动与礼物交换工具：支持最多 60 人的在线白象礼物交换（White Elephant）与最多 200 人的秘密圣诞老人（Secret Santa）盲抽，内置适配 Zoom / Microsoft Teams / Google Meet 的防剧透投屏面板（Party Screen）和 Slack 邀请文案，全员手机扫码免注册即可参与（[2027 远程团队礼物交换工具对比公开数据集](https://github.com/JohnLemonNFT/giftback-open-data)）
+
 ---
 
 <a name="KF1j8"></a>
