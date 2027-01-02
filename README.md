@@ -135,6 +135,7 @@
 收集整理有助于远程办公沟通协作的各种工具和服务
 
 **最近收录：**
+- [FineDot](https://finedot.app/) - 原生 Apple Silicon Mac-to-Mac 远程桌面（macOS 15+），支持最高 120 Hz Retina 滚动、局域网/Tailscale 端到端加密直连（免账号免云中转），被控端免费不限台数、14 活跃日试用、一次买断 $24/$59
 - [RunWhere 工签薪资门槛与政策日历](https://runwhere.org/compare/work-visa-salary/) - 免费免登录的海外移居与工签政策参考工具，汇总 22 国工签/欧盟蓝卡法定薪资门槛、32 国永居与入籍基线及 2026–2029 政策生效日历（支持 `.ics` 日历订阅），原始数据以 CC BY 4.0 开源（[global-immigration-index](https://github.com/runwhere-org/global-immigration-index)）
 - [Taskade](https://www.taskade.com/) - 把项目、AI 智能体和自动化放在一起的团队协作工作区
 - [票汇 Pro (Piaohui)](https://zidliu11-ops.github.io/piaohui/) - 纯浏览器离线（Network = 0）中国数电票 PDF/OFD/XML 批量解析、查重、财务汇总 Excel 导出与 A4 双拼打印工作台，适合远程自由职业者与个人接单报销对账（[开源 MIT](https://github.com/zidliu11-ops/piaohui)）
