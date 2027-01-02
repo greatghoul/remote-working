@@ -48,6 +48,10 @@
 
 - [RunWhere 工签薪资门槛与政策日历](https://runwhere.org/compare/work-visa-salary/) - 免费免登录的海外移居与工签政策参考工具，汇总 22 国工签/欧盟蓝卡法定薪资门槛、32 国永居与入籍基线及 2026–2029 政策生效日历（支持 `.ics` 日历订阅），原始数据以 CC BY 4.0 开源（[global-immigration-index](https://github.com/runwhere-org/global-immigration-index)）
 
+## 远程桌面
+
+- [FineDot](https://finedot.app/) - 原生 Apple Silicon Mac-to-Mac 远程桌面（两端均需 macOS 15+，官网直下公证 DMG），支持最高 120 Hz Retina 清晰滚动、无头 Mac 内置免费虚拟屏、原生中英文输入法切换与敏感剪贴板保护；通过局域网或自备私网（如 Tailscale）端到端加密直连，免账号、免云中转。被控 Mac 免费不限台数，提供 14 个活跃日免费试用（无需绑卡），一次买断 $24（中国大陆 ¥118）/ $59 无订阅。
+
 
 ---
 
