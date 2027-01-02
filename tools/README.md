@@ -31,6 +31,10 @@
 - [Echoes](https://echoes.chat/)  - 语音优先的沟通工具，正在早期[测试](https://www.v2ex.com/t/748192)阶段。
 - [小鱼易连](https://www.xylink.com/) - 国产，支持移动端、桌面端(包含信创)和微信小程序快速入会，提供高质量的视频会议服务。
 
+## 项目报价
+
+- [自由职业改稿报价计算器](https://aimakemoney.io/zh/tools/freelance-rate-calculator#project-quote) - 根据平台费率、工时和目标时薪计算额外修改费，可复制或下载给客户的报价说明，免费免登录。
+
 <a name="sw86A"></a>
 ## 收款工具
 
