@@ -134,6 +134,7 @@
 收集整理有助于远程办公沟通协作的各种工具和服务
 
 **最近收录：**
+- [RunWhere 工签薪资门槛与政策日历](https://runwhere.org/compare/work-visa-salary/) - 免费免登录的海外移居与工签政策参考工具，汇总 22 国工签/欧盟蓝卡法定薪资门槛、32 国永居与入籍基线及 2026–2029 政策生效日历（支持 `.ics` 日历订阅），原始数据以 CC BY 4.0 开源（[global-immigration-index](https://github.com/runwhere-org/global-immigration-index)）
 - [Taskade](https://www.taskade.com/) - 把项目、AI 智能体和自动化放在一起的团队协作工作区
 - [票汇 Pro (Piaohui)](https://zidliu11-ops.github.io/piaohui/) - 纯浏览器离线（Network = 0）中国数电票 PDF/OFD/XML 批量解析、查重、财务汇总 Excel 导出与 A4 双拼打印工作台，适合远程自由职业者与个人接单报销对账（[开源 MIT](https://github.com/zidliu11-ops/piaohui)）
 - [fbar114-form8938-feie2555-cli](https://github.com/hanzili/fbar114-form8938-feie2555-cli) - 开源零依赖离线 Node.js CLI，用于海外远程工作者与数字游民测算 2026 美国 FinCEN 114 FBAR、Form 8938 FATCA、Form 2555 FEIE 330 天境外居住测试及 Form 1116 FTC（MIT）
